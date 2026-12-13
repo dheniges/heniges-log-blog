@@ -3,7 +3,12 @@ title: Costa Rica
 description: Disneyland for Wildlife
 date: 2026-12-12T00:00:00.000Z
 tags: costa rica
-# unlisted: true
+comments:
+  - author: Nancy Brown
+    date: '2026-12-13T07:06:36.399Z'
+    text: |-
+      I loved your pictures and creative commentary.
+      I still have Costa Rica on my bucket list.  Looks like you had a good time.
 ---
 
 To the two of you that have stuck around to read our blog, I offer my gratitude. It's knowing that people like you are out there that makes this task of blogging barely manageable. With our production schedule of one post every 3 months, it takes a toll, but for you, dear reader, we perservere! Well, at least I do, we haven't heard from Sarah in quite some time.
