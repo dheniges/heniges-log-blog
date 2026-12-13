@@ -3,7 +3,10 @@ title: Costa Rica
 description: Disneyland for Wildlife
 date: 2026-12-12T00:00:00.000Z
 tags: costa rica
-# unlisted: true
+comments:
+  - author: Ulla
+    date: '2026-12-13T23:41:45.685Z'
+    text: So much fun to read and absolutely amazing photos!!!!!
 ---
 
 To the two of you that have stuck around to read our blog, I offer my gratitude. It's knowing that people like you are out there that makes this task of blogging barely manageable. With our production schedule of one post every 3 months, it takes a toll, but for you, dear reader, we perservere! Well, at least I do, we haven't heard from Sarah in quite some time.
