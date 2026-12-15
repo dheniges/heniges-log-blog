@@ -10,6 +10,9 @@ comments:
       So who's the other loyal follower of your musings on this travel journal?
 
       Loved your entertaining narrative and photos.
+  - author: Mom
+    date: '2026-12-15T23:10:48.415Z'
+    text: "Count me in! I'm following too\U0001F60A Great commentary and just amazing photos!!!"
 ---
 
 To the two of you that have stuck around to read our blog, I offer my gratitude. It's knowing that people like you are out there that makes this task of blogging barely manageable. With our production schedule of one post every 3 months, it takes a toll, but for you, dear reader, we perservere! Well, at least I do, we haven't heard from Sarah in quite some time.
