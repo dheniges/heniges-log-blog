@@ -10,6 +10,20 @@ comments:
       So who's the other loyal follower of your musings on this travel journal?
 
       Loved your entertaining narrative and photos.
+  - author: Nancy Brown
+    date: '2026-12-13T07:06:36.399Z'
+    text: |-
+      I loved your pictures and creative commentary.
+      I still have Costa Rica on my bucket list.  Looks like you had a good time.
+  - author: Ulla
+    date: '2026-12-13T23:41:45.685Z'
+    text: So much fun to read and absolutely amazing photos!!!!!
+  - author: Sierra
+    date: '2026-12-15T02:00:59.991Z'
+    text: Oh how I yearn to be a doofus sitting in a tree
+  - author: Mom
+    date: '2026-12-15T23:10:48.415Z'
+    text: "Count me in! I'm following too\U0001F60A Great commentary and just amazing photos!!!"
 ---
 
 To the two of you that have stuck around to read our blog, I offer my gratitude. It's knowing that people like you are out there that makes this task of blogging barely manageable. With our production schedule of one post every 3 months, it takes a toll, but for you, dear reader, we perservere! Well, at least I do, we haven't heard from Sarah in quite some time.
