@@ -24,6 +24,9 @@ comments:
   - author: Mom
     date: '2026-12-15T23:10:48.415Z'
     text: "Count me in! I'm following too\U0001F60A Great commentary and just amazing photos!!!"
+  - author: Chelsea
+    date: '2026-12-18T04:09:44.496Z'
+    text: Good to see you getting in touch with sloths again! It's been quite a few years since I've seen you with that sloth stuffed animal of your childhood.
 ---
 
 To the two of you that have stuck around to read our blog, I offer my gratitude. It's knowing that people like you are out there that makes this task of blogging barely manageable. With our production schedule of one post every 3 months, it takes a toll, but for you, dear reader, we perservere! Well, at least I do, we haven't heard from Sarah in quite some time.
