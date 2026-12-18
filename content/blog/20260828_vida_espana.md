@@ -19,6 +19,12 @@ comments:
   - author: Pete
     date: '2026-09-06T14:18:43.224Z'
     text: So nice to see your smiling faces!!  And that you’re able to hike above sea level
+  - author: Chelsea
+    date: '2026-12-18T04:01:55.363Z'
+    text: After seeing your Georgian urban photography I was getting AMPED up for the perfect shot of this plaza.... alas I will have to suffice with your descriptions.
+  - author: Chelsea
+    date: '2026-12-18T04:02:37.876Z'
+    text: 'And yes, as a reader, I am even more behind on your blog than you are, reading in reverse order.'
 ---
 
 Readers, you've been nothing but loyal, refreshing this blog on a daily, or probably hourly basis, and here we've been, frittering away our free time not writing you updates. Such is the burden of fandom, but I hope you all find the strength to carry on with only this morsel of an update.
